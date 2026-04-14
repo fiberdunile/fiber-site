@@ -22,6 +22,8 @@
             background: linear-gradient(135deg, #1B1B5E 0%, #0d0d2e 100%);
         }
         .section-padding { padding-top: 5rem; padding-bottom: 5rem; }
+        .img-placeholder { background-color: #f3f4f6; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+        .img-placeholder img { width: 100%; height: 100%; object-fit: cover; }
     </style>
 </head>
 <body class="bg-gray-50 text-gray-800">
@@ -30,7 +32,7 @@
     <nav class="bg-white shadow-md sticky top-0 z-50">
         <div class="container mx-auto px-6 py-4 flex justify-between items-center">
             <div class="flex items-center">
-                <img src="https://sc01.alicdn.com/kf/H4dd51d140ce84f909d4c3a8640766e53K.png" alt="Dunile Logo" class="h-10 mr-3">
+                <img src="images/logo.png" alt="Dunile Logo" class="h-10 mr-3" onerror="this.src='https://sc01.alicdn.com/kf/H4dd51d140ce84f909d4c3a8640766e53K.png'">
                 <span class="text-xl font-bold text-navy hidden md:block">Dunile Technology</span>
             </div>
             <div class="hidden lg:flex space-x-8 font-medium">
@@ -54,14 +56,16 @@
                 <p class="text-lg text-gray-300">Professional B2B supplier of Fiber Optic Lighting, Plastic Optical Fibers, and Intelligent Light Sources for global projects.</p>
                 <div class="flex space-x-4">
                     <a href="#inquiry" class="bg-pink text-white px-8 py-4 rounded-lg text-lg font-bold hover:shadow-lg transition">Request a Quote</a>
-                    <a href="#projects" class="border border-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-white hover:text-navy transition">Our Projects</a>
+                    <a href="https://wa.me/8615815083236" class="bg-green-600 text-white px-8 py-4 rounded-lg text-lg font-bold hover:shadow-lg transition flex items-center">
+                        <i class="fab fa-whatsapp mr-2"></i> WhatsApp Chat
+                    </a>
                 </div>
             </div>
             <div class="lg:w-1/2 mt-12 lg:mt-0 flex justify-center">
                 <div class="bg-white/10 p-4 rounded-3xl backdrop-blur-sm border border-white/20">
-                     <!-- Placeholder for product image -->
-                    <div class="w-full h-64 lg:h-80 bg-navy/50 rounded-2xl flex items-center justify-center">
-                        <i class="fas fa-lightbulb text-8xl text-pink/40"></i>
+                    <div class="w-full h-64 lg:h-80 rounded-2xl overflow-hidden img-placeholder">
+                        <img src="images/hero.jpg" alt="Fiber Optic Lighting Hero" onerror="this.style.display='none'">
+                        <i class="fas fa-lightbulb text-8xl text-pink/40" style="position: absolute;"></i>
                     </div>
                 </div>
             </div>
@@ -75,21 +79,30 @@
         <h2 class="text-3xl font-bold text-navy text-center mb-12">Project Series</h2>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div class="bg-white rounded-xl shadow-lg overflow-hidden group">
-                <div class="h-48 bg-gray-200 flex items-center justify-center group-hover:bg-gray-300 transition"><i class="fas fa-hotel text-4xl text-gray-400"></i></div>
+                <div class="h-48 img-placeholder group-hover:bg-gray-300 transition">
+                    <img src="images/cat1/cat1_1.jpg" alt="Project 1" onerror="this.style.display='none'">
+                    <i class="fas fa-hotel text-4xl text-gray-400" style="position: absolute;"></i>
+                </div>
                 <div class="p-6">
                     <h3 class="font-bold text-xl mb-2">Hotel Ceiling Starry Skies</h3>
                     <p class="text-gray-600">Complete fiber optic solutions for luxury hotel interior star ceiling designs.</p>
                 </div>
             </div>
             <div class="bg-white rounded-xl shadow-lg overflow-hidden group">
-                <div class="h-48 bg-gray-200 flex items-center justify-center group-hover:bg-gray-300 transition"><i class="fas fa-car text-4xl text-gray-400"></i></div>
+                <div class="h-48 img-placeholder group-hover:bg-gray-300 transition">
+                    <img src="images/cat2/cat2_1.jpg" alt="Project 2" onerror="this.style.display='none'">
+                    <i class="fas fa-car text-4xl text-gray-400" style="position: absolute;"></i>
+                </div>
                 <div class="p-6">
                     <h3 class="font-bold text-xl mb-2">Automotive Ambient Lighting</h3>
                     <p class="text-gray-600">Custom fiber optics for high-end automotive interior mood lighting.</p>
                 </div>
             </div>
             <div class="bg-white rounded-xl shadow-lg overflow-hidden group">
-                <div class="h-48 bg-gray-200 flex items-center justify-center group-hover:bg-gray-300 transition"><i class="fas fa-swimmer text-4xl text-gray-400"></i></div>
+                <div class="h-48 img-placeholder group-hover:bg-gray-300 transition">
+                    <img src="images/cat3/cat3_1.jpg" alt="Project 3" onerror="this.style.display='none'">
+                    <i class="fas fa-swimmer text-4xl text-gray-400" style="position: absolute;"></i>
+                </div>
                 <div class="p-6">
                     <h3 class="font-bold text-xl mb-2">Underwater Pool Lighting</h3>
                     <p class="text-gray-600">Safe, non-conductive lighting solutions for swimming pools and gardens.</p>
@@ -111,8 +124,14 @@
                     </ul>
                 </div>
                 <div class="lg:w-1/2 grid grid-cols-2 gap-4">
-                    <div class="h-40 bg-white/10 rounded-lg flex items-center justify-center"><i class="fas fa-project-diagram text-3xl"></i></div>
-                    <div class="h-40 bg-white/10 rounded-lg flex items-center justify-center"><i class="fas fa-wave-square text-3xl"></i></div>
+                    <div class="h-40 bg-white/10 rounded-lg overflow-hidden img-placeholder">
+                        <img src="images/cat4/cat4_1.jpg" alt="Fiber Product" onerror="this.style.display='none'">
+                        <i class="fas fa-project-diagram text-3xl" style="position: absolute;"></i>
+                    </div>
+                    <div class="h-40 bg-white/10 rounded-lg overflow-hidden img-placeholder">
+                        <img src="images/cat4/cat4_2.jpg" alt="Fiber Product 2" onerror="this.style.display='none'">
+                        <i class="fas fa-wave-square text-3xl" style="position: absolute;"></i>
+                    </div>
                 </div>
             </div>
         </div>
@@ -144,15 +163,18 @@
                 <p class="text-gray-600 max-w-2xl mx-auto">Based in Shantou, we are a professional trader with years of experience in the international fiber optic market.</p>
             </div>
             <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-                <div class="bg-white p-4 rounded-lg shadow-sm text-center border-t-2 border-pink">
+                <div class="bg-white p-4 rounded-lg shadow-sm text-center border-t-2 border-pink overflow-hidden">
+                    <img src="images/cert.jpg" alt="Certificate" class="h-32 mx-auto mb-3 object-contain" onerror="this.style.display='none'">
                     <i class="fas fa-award text-3xl text-navy mb-3"></i>
                     <p class="text-sm font-bold">CE Certified</p>
                 </div>
-                <div class="bg-white p-4 rounded-lg shadow-sm text-center border-t-2 border-pink">
+                <div class="bg-white p-4 rounded-lg shadow-sm text-center border-t-2 border-pink overflow-hidden">
+                    <img src="images/factory1.jpg" alt="Factory" class="h-32 mx-auto mb-3 object-cover" onerror="this.style.display='none'">
                     <i class="fas fa-shield-alt text-3xl text-navy mb-3"></i>
                     <p class="text-sm font-bold">RoHS Compliant</p>
                 </div>
-                <div class="bg-white p-4 rounded-lg shadow-sm text-center border-t-2 border-pink">
+                <div class="bg-white p-4 rounded-lg shadow-sm text-center border-t-2 border-pink overflow-hidden">
+                    <img src="images/factory2.jpg" alt="Export" class="h-32 mx-auto mb-3 object-cover" onerror="this.style.display='none'">
                     <i class="fas fa-globe text-3xl text-navy mb-3"></i>
                     <p class="text-sm font-bold">Global Export</p>
                 </div>
@@ -171,23 +193,26 @@
                 <h2 class="text-3xl font-bold mb-6">Contact Us</h2>
                 <p class="mb-8 opacity-80">Send us your project requirements for a custom quotation.</p>
                 <div class="space-y-4">
-                    <p><i class="fab fa-whatsapp mr-2 text-green-400"></i> WhatsApp: +86 158 1508 3236</p>
-                    <p><i class="fas fa-envelope mr-2"></i> sales@dunile.com</p>
+                    <p><a href="https://wa.me/8615815083236" class="hover:text-green-400 transition flex items-center"><i class="fab fa-whatsapp mr-2 text-green-400"></i> WhatsApp Chat</a></p>
+                    <p><a href="mailto:fiber@dunile-tech.com" class="hover:text-pink transition flex items-center"><i class="fas fa-envelope mr-2"></i> fiber@dunile-tech.com</a></p>
+                </div>
+                <div class="mt-8">
+                    <a href="mailto:fiber@dunile-tech.com" class="bg-pink text-white px-4 py-2 rounded-lg text-sm font-bold hover:opacity-90 transition block text-center">One-click Email</a>
                 </div>
             </div>
             <div class="md:w-2/3 p-12">
-                <form action="#" method="POST" class="space-y-4">
+                <form action="#" class="space-y-4" onsubmit="alert('Thank you for your message! For immediate assistance, please use WhatsApp or the Email button.'); return false;">
                     <div>
                         <label class="block text-sm font-bold mb-1">Your Name</label>
-                        <input type="text" class="w-full border-gray-200 border p-3 rounded-lg focus:ring-2 focus:ring-pink focus:outline-none" placeholder="Enter your name" required>
+                        <input type="text" name="name" class="w-full border-gray-200 border p-3 rounded-lg focus:ring-2 focus:ring-pink focus:outline-none" placeholder="Enter your name" required>
                     </div>
                     <div>
                         <label class="block text-sm font-bold mb-1">Business Email</label>
-                        <input type="email" class="w-full border-gray-200 border p-3 rounded-lg focus:ring-2 focus:ring-pink focus:outline-none" placeholder="Email address" required>
+                        <input type="email" name="email" class="w-full border-gray-200 border p-3 rounded-lg focus:ring-2 focus:ring-pink focus:outline-none" placeholder="Email address" required>
                     </div>
                     <div>
                         <label class="block text-sm font-bold mb-1">Requirements</label>
-                        <textarea class="w-full border-gray-200 border p-3 rounded-lg h-32 focus:ring-2 focus:ring-pink focus:outline-none" placeholder="Which products are you interested in?" required></textarea>
+                        <textarea name="message" class="w-full border-gray-200 border p-3 rounded-lg h-32 focus:ring-2 focus:ring-pink focus:outline-none" placeholder="Which products are you interested in?" required></textarea>
                     </div>
                     <button type="submit" class="w-full bg-navy text-white font-bold py-4 rounded-lg hover:bg-opacity-90 transition">Send Inquiry</button>
                 </form>
@@ -199,11 +224,12 @@
     <footer class="bg-navy text-white py-12 px-6 border-t border-white/10">
         <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
             <div class="mb-6 md:mb-0">
-                <img src="https://sc01.alicdn.com/kf/H4dd51d140ce84f909d4c3a8640766e53K.png" alt="Dunile Logo" class="h-8 brightness-0 invert opacity-80">
+                <img src="images/logo.png" alt="Dunile Logo" class="h-8 brightness-0 invert opacity-80" onerror="this.src='https://sc01.alicdn.com/kf/H4dd51d140ce84f909d4c3a8640766e53K.png'">
             </div>
             <p class="text-sm opacity-60">&copy; 2026 Shantou Dunile Technology Co., Ltd. All rights reserved.</p>
             <div class="flex space-x-6 mt-6 md:mt-0">
                 <a href="https://wa.me/8615815083236" class="text-2xl hover:text-green-400"><i class="fab fa-whatsapp"></i></a>
+                <a href="mailto:fiber@dunile-tech.com" class="text-2xl hover:text-pink"><i class="fas fa-envelope"></i></a>
             </div>
         </div>
     </footer>
